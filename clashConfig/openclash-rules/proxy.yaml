@@ -27,3 +27,37 @@ payload:
   - DOMAIN,auth.tesla.cn,Proxy
   - DOMAIN,owner-api.vn.cloud.tesla.cn,Proxy
   - DOMAIN,streaming.vn.cloud.tesla.cn,Proxy
+  - DOMAIN-SUFFIX,teslamotorsclub.com
+  # ----------------------------------------------------
+  # Orca - 远程中继与登录（流量极小，建议代理保稳定）
+  # ----------------------------------------------------
+  - DOMAIN-SUFFIX,orca.dev
+  - DOMAIN-SUFFIX,onorca.dev
+  # 如直连更新失败再取消下面注释（近 30 天 6.71 GB，建议先直连省流量）
+  # - DOMAIN-SUFFIX,usemagpie.ai
+  # ----------------------------------------------------
+  # AI / 模型与开发工具
+  # ----------------------------------------------------
+  - DOMAIN-SUFFIX,hf.co
+  - DOMAIN-SUFFIX,huggingface.co
+  - DOMAIN-SUFFIX,civitai.com
+  - DOMAIN-SUFFIX,models.dev
+  - DOMAIN-SUFFIX,opencode.ai
+  - DOMAIN-SUFFIX,t3coderelay.com
+  # ----------------------------------------------------
+  # 设计 / 翻译
+  # ----------------------------------------------------
+  - DOMAIN-SUFFIX,figma.com
+  - DOMAIN-SUFFIX,deepl.com
+  # ----------------------------------------------------
+  # Home Assistant / DNS 依赖
+  # ----------------------------------------------------
+  - DOMAIN-SUFFIX,blockchain.info
+  - DOMAIN-SUFFIX,cloudflare-dns.com
+  # ----------------------------------------------------
+  # 其他海外站点（按需保留）
+  # ----------------------------------------------------
+  - DOMAIN-SUFFIX,pureapk.com
+  - DOMAIN-SUFFIX,javcdn.cc
+  - DOMAIN-SUFFIX,javbus22.com
+  - DOMAIN-SUFFIX,mgstage.com
