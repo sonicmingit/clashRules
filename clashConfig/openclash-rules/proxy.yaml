@@ -55,6 +55,12 @@ payload:
   - DOMAIN-SUFFIX,blockchain.info
   - DOMAIN-SUFFIX,cloudflare-dns.com
   # ----------------------------------------------------
+  # 其他海外站点（按需保留）
+  # ----------------------------------------------------
+  - DOMAIN-SUFFIX,pureapk.com
+  - DOMAIN-SUFFIX,javcdn.cc
+  - DOMAIN-SUFFIX,javbus22.com
+  - DOMAIN-SUFFIX,mgstage.com
   # 其他
   # 一个主打音视频下载工具（核心产品叫 VidJuice UniTube）的官网
   # 独立游戏平台 itch.io 上一位叫 TheTogi 的创作者主页
@@ -64,9 +70,4 @@ payload:
   - DOMAIN,thetogi.itch.io
   - DOMAIN,stringers.io
   # ----------------------------------------------------
-  # 其他海外站点（按需保留）
-  # ----------------------------------------------------
-  - DOMAIN-SUFFIX,pureapk.com
-  - DOMAIN-SUFFIX,javcdn.cc
-  - DOMAIN-SUFFIX,javbus22.com
-  - DOMAIN-SUFFIX,mgstage.com
+  #
