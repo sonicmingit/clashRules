@@ -55,6 +55,15 @@ payload:
   - DOMAIN-SUFFIX,blockchain.info
   - DOMAIN-SUFFIX,cloudflare-dns.com
   # ----------------------------------------------------
+  # 其他
+  # 一个主打音视频下载工具（核心产品叫 VidJuice UniTube）的官网
+  # 独立游戏平台 itch.io 上一位叫 TheTogi 的创作者主页
+  # 一个面向独立开发者和 AI 编程助手（如 Claude Code、Cursor 等）的移动端 App 工具箱
+  # ----------------------------------------------------
+  - DOMAIN,vidjuice.com
+  - DOMAIN,thetogi.itch.io
+  - DOMAIN,stringers.io
+  # ----------------------------------------------------
   # 其他海外站点（按需保留）
   # ----------------------------------------------------
   - DOMAIN-SUFFIX,pureapk.com

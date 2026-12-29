@@ -53,3 +53,12 @@ payload:
   - DOMAIN-SUFFIX,m.daocloud.io
   - DOMAIN-SUFFIX,ixdev.cn
   - DOMAIN-SUFFIX,vpc-huhe206-registry.cucloud.cn
+  # Hugging Face
+  # - DOMAIN-SUFFIX,hf.co
+  # Hugging Face 镜像站
+  - DOMAIN-SUFFIX,hf-mirror.com
+  # ----------------------------------------------------------
+  # lucky CF 直连
+  # ----------------------------------------------------------
+  - DOMAIN-SUFFIX,argotunnel.com
+  - DST-PORT,7844
