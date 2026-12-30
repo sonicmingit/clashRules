@@ -70,4 +70,5 @@ payload:
   - DOMAIN,thetogi.itch.io
   - DOMAIN,stringers.io
   # ----------------------------------------------------
-  #
+  # onedrive 网页代理
+  - DOMAIN,onedrive.live.com,Proxy

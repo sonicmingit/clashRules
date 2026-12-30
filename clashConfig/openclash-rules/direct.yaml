@@ -62,3 +62,13 @@ payload:
   # ----------------------------------------------------------
   - DOMAIN-SUFFIX,argotunnel.com
   - DST-PORT,7844
+  # OneDrive 客户端同步与文件存储直连
+  - DOMAIN-KEYWORD,onedrive,DIRECT
+  - DOMAIN-KEYWORD,1drv,DIRECT
+  - DOMAIN-KEYWORD,skydrive,DIRECT
+  - DOMAIN-SUFFIX,livefilestore.com,DIRECT
+  - DOMAIN-SUFFIX,storage.live.com,DIRECT
+  - DOMAIN-SUFFIX,storage.msn.com,DIRECT
+  - DOMAIN-SUFFIX,sharepoint.com,DIRECT
+  - DOMAIN-SUFFIX,oneclient.sfx.ms,DIRECT
+  - DOMAIN-SUFFIX,svc.ms,DIRECT
